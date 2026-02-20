@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightWave Digital | Grow Your Brand Online</title>
+  <meta name="description" content="BrightWave Digital is a full-service marketing agency helping brands scale with SEO, PPC, social media, and conversion optimization." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="nav container">
+      <a href="#home" class="logo">Bright<span>Wave</span></a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn btn-small">Get Proposal</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content container">
+      <p class="eyebrow">Digital Marketing Agency</p>
+      <h1>Turn Clicks Into Customers.</h1>
+      <p class="lead">We build performance-driven campaigns that increase traffic, leads, and revenue for ambitious brands.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#contact">Book a Strategy Call</a>
+        <a class="btn btn-outline" href="#work">See Case Studies</a>
+      </div>
+      <div class="stats">
+        <article><strong>+312%</strong><span>Avg. lead growth</span></article>
+        <article><strong>$28M</strong><span>Ad spend managed</span></article>
+        <article><strong>96%</strong><span>Client retention</span></article>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="services" class="section container">
+      <h2>Services That Drive Results</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>SEO & Content</h3>
+          <p>Rank where buying decisions happen with technical SEO, topical authority, and content strategy.</p>
+        </article>
+        <article class="card">
+          <h3>Paid Media</h3>
+          <p>Scale faster through high-converting campaigns across Google, Meta, TikTok, and LinkedIn.</p>
+        </article>
+        <article class="card">
+          <h3>Social Growth</h3>
+          <p>Build a magnetic brand presence with creative strategy, content production, and community management.</p>
+        </article>
+        <article class="card">
+          <h3>CRO & Analytics</h3>
+          <p>Improve conversion rates with data-backed landing pages, A/B testing, and event tracking.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="section section-alt">
+      <div class="container">
+        <h2>Featured Wins</h2>
+        <div class="grid case-studies">
+          <article class="case">
+            <h3>Ecommerce Apparel Brand</h3>
+            <p>Increased ROAS by 4.2x in 90 days with creative testing and audience segmentation.</p>
+          </article>
+          <article class="case">
+            <h3>B2B SaaS Company</h3>
+            <p>Grew demo requests by 187% via full-funnel search campaigns and optimized landing pages.</p>
+          </article>
+          <article class="case">
+            <h3>Local Healthcare Group</h3>
+            <p>Generated 1,200+ monthly qualified leads with local SEO and paid search campaigns.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container split">
+      <div>
+        <h2>Your Growth Partner, Not Just Another Agency</h2>
+        <p>At BrightWave, senior strategists lead every account. We combine creative thinking with rigorous performance analysis to uncover opportunities your competitors miss.</p>
+      </div>
+      <aside class="highlight">
+        <h3>What You Get</h3>
+        <ul>
+          <li>Dedicated strategist + weekly reporting</li>
+          <li>90-day growth roadmap</li>
+          <li>Transparent KPIs and attribution</li>
+          <li>Creative and media teams under one roof</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container form-wrap">
+        <div>
+          <h2>Let’s Build Your Growth Engine</h2>
+          <p>Share a few details and we’ll send a tailored strategy proposal within 48 hours.</p>
+        </div>
+        <form id="lead-form" class="lead-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" required placeholder="Jane Smith" />
+          </label>
+          <label>
+            Work Email
+            <input type="email" name="email" required placeholder="jane@company.com" />
+          </label>
+          <label>
+            Monthly Budget
+            <select name="budget" required>
+              <option value="">Select one</option>
+              <option>$3k-$10k</option>
+              <option>$10k-$25k</option>
+              <option>$25k+</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Request Proposal</button>
+          <p id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> BrightWave Digital. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
